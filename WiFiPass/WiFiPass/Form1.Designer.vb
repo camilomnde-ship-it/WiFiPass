@@ -1,4 +1,4 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
+<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
 Partial Class FrmWIFI
     Inherits System.Windows.Forms.Form
 
@@ -58,7 +58,7 @@ Partial Class FrmWIFI
         Me.LBLTEXT.Name = "LBLTEXT"
         Me.LBLTEXT.Size = New System.Drawing.Size(406, 27)
         Me.LBLTEXT.TabIndex = 2
-        Me.LBLTEXT.Text = "What's my WiFi proffile PASSWORD?"
+        Me.LBLTEXT.Text = "What's my WiFi profile PASSWORD?"
         '
         'FrmWIFI
         '
